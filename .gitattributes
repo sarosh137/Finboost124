@@ -2,3 +2,4 @@
 *.tcn filter=lfs diff=lfs merge=lfs -text
 *.xgb filter=lfs diff=lfs merge=lfs -text
 *.pkl filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
