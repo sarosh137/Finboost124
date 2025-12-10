@@ -1,8 +1,16 @@
+# Ignore virtual environments
+venv/
+.env/
+
+# Ignore cache
 __pycache__/
-.ipynb_checkpoints/
-data/
-logs/
-models/
-*.pyc
-venv/ 
-configs/settings.json 
+
+# Ignore logs
+logs/*
+
+# Allow data & models
+!models/
+!data/
+
+# Ignore temporary processed files
+data/processed_*.parquet
